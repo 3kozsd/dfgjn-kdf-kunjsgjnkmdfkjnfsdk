@@ -1,0 +1,78 @@
+# React Native
+node_modules/
+npm-debug.log
+yarn-error.log
+.expo/
+.expo-shared/
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# iOS
+*.xcodeproj
+*.xcworkspace
+!default.xcworkspace
+Pods/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# AI Models
+*.onnx
+*.tflite
+models/
+!models/.gitkeep
+
+# Assets (users will add their own)
+assets/characters/*/profile.jpg
+assets/characters/*/milestone_*.jpg
+
+# Logs
+logs/
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.vscode/
+.cache/
+tmp/
+temp/
